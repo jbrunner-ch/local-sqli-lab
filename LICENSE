@@ -1,0 +1,37 @@
+Source-Available Personal & Educational License
+Copyright (c) 2026 SwissDev (swissdev-ch). All rights reserved.
+
+1. Permitted Use
+   You are granted a non-exclusive, non-transferable, revocable license to:
+   - View and inspect the source code and documentation of this Software.
+   - Clone, download, and run the Software strictly on your own local machine
+     or isolated private lab environment for personal learning, educational
+     SQL injection analysis, and authorized local security scanner testing.
+
+2. Prohibited Actions
+   Without the explicit prior written permission of the copyright holder, you
+   may NOT:
+   (a) Redistribute, republish, mirror, or share original or modified versions
+       of the Software or documentation;
+   (b) Deploy or host the Software on any public server, cloud environment, or
+       untrusted network;
+   (c) Sell, rent, sublicense, or use the Software or any derivative works for
+       any commercial purpose;
+   (d) Remove or alter this license notice or copyright attribution.
+
+3. No Implied License
+   No license or rights are granted by implication, estoppel, or otherwise.
+   All intellectual property rights remain exclusively with the copyright holder.
+
+4. Disclaimer of Warranty & Responsible Use
+   THIS SOFTWARE IS INTENTIONALLY VULNERABLE AND IS PROVIDED "AS IS", WITHOUT
+   WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+   WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE
+   FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OR MISUSE OF
+   THE SOFTWARE.
+
+5. Permission Requests
+   To request explicit written permission for any use outside Section 1, please
+   contact: swissdev.ch@gmail.com or open an inquiry at
+   https://github.com/swissdev-ch/local-sqli-lab.

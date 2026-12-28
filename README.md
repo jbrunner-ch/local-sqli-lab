@@ -35,6 +35,7 @@ A lightweight, intentionally vulnerable web application built with **Python (Fla
 ├── static/
 │   └── index.html         # Simple login form (POST /login)
 ├── Guide.pdf              # Detailed printable PDF guide
+├── LICENSE                # Source-Available Personal & Educational License
 └── README.md              # Project documentation
 ```
 
@@ -53,8 +54,8 @@ A lightweight, intentionally vulnerable web application built with **Python (Fla
 
 1. **Clone the repository** and enter the project directory:
    ```bash
-   git clone https://github.com/jbrunner-ch/Testwebsite_sql_injection.git
-   cd Testwebsite_sql_injection
+   git clone https://github.com/swissdev-ch/local-sqli-lab.git
+   cd local-sqli-lab
    ```
 2. **Build and start the containers:**
    ```bash
@@ -162,3 +163,9 @@ curl -i -X POST http://127.0.0.1:5000/login -d "username='&password=x"
 - **`Access denied for user 'root'@'localhost'`:** Your local MySQL uses a different password than `rootpass`. Set `$env:DB_PASSWORD="YOUR_PASSWORD"` before running `py app.py`.
 - **`Unknown MySQL server host 'db'`:** You ran `app.py` directly without setting `$env:DB_HOST="127.0.0.1"`.
 - **Port `3306` or `5000` already in use:** Stop any conflicting local MySQL/web service or adjust the left side of the port mapping in `docker-compose.yml`.
+
+---
+
+## License
+
+**Source-Available Personal & Educational License** — see [LICENSE](./LICENSE). You may inspect, clone, and run this lab strictly on your own local machine for personal or educational security testing; redistribution, public hosting, and commercial use are prohibited without prior written permission.
